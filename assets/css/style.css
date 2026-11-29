@@ -1606,17 +1606,23 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .filter-list {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
-    gap: 25px;
+    gap: 12px 25px;
     padding-left: 5px;
     margin-bottom: 30px;
+  }
+
+  .filter-item {
+    flex-shrink: 0;
   }
 
   .filter-item button {
     color: var(--light-gray);
     font-size: var(--fs-5);
     transition: var(--transition-1);
+    white-space: nowrap;
   }
 
   .filter-item button:hover { color: var(--light-gray-70); }
